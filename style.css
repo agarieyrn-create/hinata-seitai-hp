@@ -35,14 +35,14 @@ h2{font-size:clamp(26px,3.6vw,40px)}
 .hero{position:relative;min-height:calc(100svh - 73px);display:flex;align-items:center;background:var(--sand);overflow:hidden}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% center}
 .hero .wrap{position:relative;z-index:2;width:100%}
-.hero .copy{max-width:480px}
+.hero .copy{max-width:520px}
 .hero .sub{font-size:13px;letter-spacing:.16em;color:#4b5a55;margin-bottom:22px}
 .hero h1{font-size:clamp(26px,3vw,38px)}
 .hero .lead{max-width:24em}
-.offer{display:inline-block;margin-top:26px;padding:8px 16px;border:1px solid var(--accent);color:var(--accent);font-weight:700;font-size:14px}
+.offer{display:inline-block;margin-top:26px;padding:4px 0 4px 12px;border-left:3px solid var(--accent);color:var(--accent);font-weight:700;font-size:14px}
 
 /* page title (sub pages) */
-.pagehead{padding:72px 0 24px}
+.pagehead{padding-top:72px;padding-bottom:24px}
 .pagehead h1{font-size:clamp(28px,4vw,42px)}
 .pagehead .lead{margin-top:16px}
 
