@@ -24,6 +24,17 @@
 <link rel="stylesheet" href="motion.css">
 <link rel="preload" as="image" href="images/hero.webp">
 <link rel="stylesheet" href="extra.css">
+
+<style>
+.detail-gallery{background:#f6f1e8;color:#2a3734;padding:clamp(42px,7vw,92px) 0}
+.detail-gallery .detail-lead{margin:0 0 24px;max-width:64ch;line-height:1.75}
+.detail-gallery .detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
+.detail-gallery figure{margin:0;min-width:0}
+.detail-gallery figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.detail-gallery figcaption{padding:8px 0 0;font-size:.88rem;line-height:1.45;letter-spacing:.03em}
+.detail-gallery small{display:block;margin-top:18px;font-size:.73rem}
+@media(max-width:720px){.detail-gallery .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <header>
@@ -119,6 +130,25 @@
         <div class="row"><div>回数券（5回）<small>1回あたり ¥6,000（通常より ¥600 お得）</small></div><span>60分×5</span><em>¥30,000</em></div>
       </div>
       <p class="note">※料金は税込です。すべて架空の内容です。<a class="note-link" href="price.html">料金・施術の流れをくわしく見る</a></p>
+    </div>
+  </section>
+
+  
+  <section class="detail-gallery" aria-labelledby="detail-gallery-title">
+    <div class="wrap">
+      <h2 id="detail-gallery-title">はじめての方へ、院内をご案内</h2>
+      <p class="detail-lead">受付から施術室まで、来院前に場所の雰囲気をご覧いただけます。</p>
+      <div class="detail-grid">
+        <figure><img width="435" height="435" src="images/detail-reception.webp" alt="木のカウンターがある受付" loading="lazy" decoding="async"><figcaption>木のカウンターがある受付</figcaption></figure>
+        <figure><img width="436" height="435" src="images/detail-waiting.webp" alt="窓の光が入る待合" loading="lazy" decoding="async"><figcaption>窓の光が入る待合</figcaption></figure>
+        <figure><img width="435" height="435" src="images/detail-room.webp" alt="落ち着いた施術スペース" loading="lazy" decoding="async"><figcaption>落ち着いた施術スペース</figcaption></figure>
+        <figure><img width="436" height="435" src="images/detail-intake.webp" alt="最初にお話をうかがう席" loading="lazy" decoding="async"><figcaption>最初にお話をうかがう席</figcaption></figure>
+        <figure><img width="435" height="436" src="images/detail-towels.webp" alt="清潔なタオルと施術台" loading="lazy" decoding="async"><figcaption>清潔なタオルと施術台</figcaption></figure>
+        <figure><img width="436" height="436" src="images/detail-mirror.webp" alt="姿勢を確認する鏡" loading="lazy" decoding="async"><figcaption>姿勢を確認する鏡</figcaption></figure>
+        <figure><img width="435" height="436" src="images/detail-explanation.webp" alt="模型を使って説明する様子" loading="lazy" decoding="async"><figcaption>模型を使って説明する様子</figcaption></figure>
+        <figure><img width="436" height="436" src="images/detail-mat.webp" alt="セルフケアを確認するスペース" loading="lazy" decoding="async"><figcaption>セルフケアを確認するスペース</figcaption></figure>
+      </div>
+      <small>掲載写真は、架空の制作例に合わせたAI生成イメージです。</small>
     </div>
   </section>
 
