@@ -44,7 +44,14 @@ h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
 a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
 </style>
-</head>
+<style>
+.pf-path{background:#faf6ea;color:#443623;padding:clamp(18px,3vw,38px) 5%;gap:10px clamp(22px,5vw,90px);font-weight:700}
+.pf-path a:not(.pf-home){font-size:clamp(14px,1.35vw,18px);min-height:48px;line-height:1.6;letter-spacing:.025em}
+.pf-path a img{width:clamp(90px,11vw,160px);}
+.pf-path a:focus-visible,.pf-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:720px){.pf-path{gap:6px 18px}.pf-path a img{width:23%;max-width:78px}.pf-path a:not(.pf-home){font-size:14px}.pf-path a:has(img)+a:has(img){padding-top:8px;border-top:1px solid #8884}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style></head>
 <body>
 <header>
   <div class="wrap">
@@ -66,8 +73,8 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
     <div class="wrap">
       <div class="copy">
         <p class="sub">那覇市｜完全予約制の整体院</p>
-        <h1>慢性的な肩こり・腰痛に、<br>原因から向き合う。</h1>
-        <p class="lead">20分のカウンセリングと検査で、体の状態を一緒に確かめます。そのうえで、あなたに合う施術と通う目安をお伝えします。</p>
+        <h1>肩こりや腰痛のこと、<br>まずは20分、伺います。</h1>
+        <p class="lead">初回60分のうち、最初の20分はカウンセリングと検査に使います。体の状態を一緒に確かめます。そのうえで、あなたに合う施術と通う目安をお伝えします。</p>
         <span class="offer">初回体験 60分 3,980円</span>
         <div class="actions">
           <a class="btn primary" href="#" data-link="line">LINEで初回予約</a>
@@ -80,7 +87,7 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
   
 <div class="pf-path"><a href="price.html"><img src="images/counseling.webp" alt="" loading="lazy" decoding="async">初回の流れと料金 →</a>
 <a href="access.html"><img src="images/hero.webp" alt="" loading="lazy" decoding="async">入口とアクセス →</a>
-<a class="pf-home" href="https://agarieyrn-create.github.io/#work-hinata-seitai-hp">← 制作実績一覧に戻る</a></div>
+</div>
 <section class="x-sec x-demo x-hinata" data-demo="4000,4000,4000,4000">
     <div class="wrap">
       <p class="label">01　お悩み</p>
