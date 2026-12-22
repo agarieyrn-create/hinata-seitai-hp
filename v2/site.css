@@ -197,7 +197,7 @@ p,li,dd,figcaption{text-wrap:pretty}h1,h2,h3{text-wrap:balance;word-break:auto-p
 .menu{width:100%;border-collapse:collapse;margin-top:32px;background:var(--wh);border-radius:10px;overflow:hidden}
 .menu th,.menu td{padding:18px 20px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
 .menu tr.first{background:var(--sun2)}
-.menu th b{font-family:"Zen Maru Gothic",sans-serif;font-size:19px;display:block}
+.menu th b{font-size:18px;display:block}
 .menu th span{font-size:13px;color:var(--mute);font-weight:400}
 .menu td.min{white-space:nowrap;color:var(--mute);font-size:15px}
 .menu td.yen{text-align:right;white-space:nowrap;font-family:"Zen Maru Gothic",sans-serif;font-size:26px;color:var(--gr);font-weight:700}
