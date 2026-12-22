@@ -238,7 +238,15 @@
     ans.innerHTML = '<b>' + D[k][0] + '</b><p>' + D[k][1] + 'そんなときは、まず20分のカウンセリングで原因を一緒に探します。</p><a href="symptoms.html#' + D[k][2] + '">' + D[k][0] + 'についてくわしく見る</a>';
   }
   btns.forEach(function (b) { b.addEventListener('click', function () { show(+b.dataset.k); }); });
-  [].forEach.call(document.querySelectorAll('.fig .hit rect'), function (r) { r.addEventListener('click', function () { show(+r.getAttribute('data-k')); }); });
+  var svg = document.querySelector('.fig svg');
+  var zones = [].slice.call(document.querySelectorAll('.fig .hit rect'));
+  svg.addEventListener('click', function (e) {
+    var b = svg.getBoundingClientRect(), x = (e.clientX - b.left) * 200 / b.width, y = (e.clientY - b.top) * 340 / b.height;
+    zones.forEach(function (r) {
+      var rx = +r.getAttribute('x'), ry = +r.getAttribute('y');
+      if (x >= rx && x <= rx + +r.getAttribute('width') && y >= ry && y <= ry + +r.getAttribute('height')) show(+r.getAttribute('data-k'));
+    });
+  });
   show(0);
   var els = [].slice.call(document.querySelectorAll('.rv'));
   if (/noanim/.test(location.search) || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
