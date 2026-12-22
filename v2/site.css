@@ -251,4 +251,5 @@ p,li,dd,figcaption{text-wrap:pretty}h1,h2,h3{text-wrap:balance;word-break:auto-p
   .menu td.min{display:none}
   .menu td.yen{font-size:22px}
   .wide{aspect-ratio:3/2}
+  .prof img{aspect-ratio:1/1;object-position:50% 20%}
 }
