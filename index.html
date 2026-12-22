@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja" class="home">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,188 +13,233 @@
 <meta property="og:url" content="https://agarieyrn-create.github.io/hinata-seitai-hp/">
 <meta property="og:image" content="https://agarieyrn-create.github.io/hinata-seitai-hp/images/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232f7a5f'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"ひなた整体院（架空）","address":{"@type":"PostalAddress","addressRegion":"沖縄県","addressLocality":"那覇市","streetAddress":"○○1-2-3"},"telephone":"098-000-0000","openingHours":"Mo-Sa 09:30-20:00"}
 </script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232e6b58'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="motion.css">
-<link rel="preload" as="image" href="images/hero.webp">
-<link rel="stylesheet" href="extra.css">
-
-<style>
-.detail-gallery{background:#f6f1e8;color:#2a3734;padding:clamp(42px,7vw,92px) 0}
-.detail-gallery .detail-lead{margin:0 0 24px;max-width:64ch;line-height:1.75}
-.detail-gallery .detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
-.detail-gallery figure{margin:0;min-width:0}
-.detail-gallery figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
-.detail-gallery figcaption{padding:8px 0 0;font-size:.88rem;line-height:1.45;letter-spacing:.03em}
-.detail-gallery small{display:block;margin-top:18px;font-size:.73rem}
-@media(max-width:720px){.detail-gallery .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<style>
-h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
-.pf-path{background:#f4f7fa;color:#252b28;font:500 15px/1.55 system-ui,sans-serif;padding:18px 5%;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 4vw;position:relative;z-index:1}
-.pf-path a,a.pf-home{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:inherit;font:inherit;text-decoration:none}
-.pf-path a:hover,a.pf-home:hover{text-decoration:underline;text-underline-offset:5px}
-.pf-path a img{position:static;width:clamp(78px,9vw,130px);height:auto;aspect-ratio:1.6;object-fit:cover;opacity:1}
-a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
-</style>
-<style>
-.pf-path{background:#faf6ea;color:#443623;padding:clamp(18px,3vw,38px) 5%;gap:10px clamp(22px,5vw,90px);font-weight:700}
-.pf-path a:not(.pf-home){font-size:clamp(14px,1.35vw,18px);min-height:48px;line-height:1.6;letter-spacing:.025em}
-.pf-path a img{width:clamp(90px,11vw,160px);}
-.pf-path a:focus-visible,.pf-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-@media(max-width:720px){.pf-path{gap:6px 18px}.pf-path a img{width:23%;max-width:78px}.pf-path a:not(.pf-home){font-size:14px}.pf-path a:has(img)+a:has(img){padding-top:8px;border-top:1px solid #8884}}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
-</style></head>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">ひなた整体院</a>
-    <nav>
-      <a class="cur" href="index.html">ホーム</a>
-      <a href="symptoms.html">お悩み別</a>
-      <a href="price.html">料金・流れ</a>
-      <a href="about.html">院について</a>
-      <a href="access.html">アクセス・FAQ</a>
-      <a class="btn-s" href="#" data-link="line">LINEで予約</a>
-    </nav>
+
+<header class="hd">
+  <div class="wrap top">
+    <a class="logo" href="#top"><b>ひなた整体院</b><span>那覇市・完全予約制</span></a>
+    <div class="tel">
+      <a class="num" href="tel:0980000000"><b>098-000-0000</b><small>9:30〜20:00　日曜・祝日休み</small></a>
+      <a class="btn g" href="#" data-link="line">LINEで予約</a>
+    </div>
   </div>
+  <nav aria-label="ページ"><ul>
+    <li><a class="cur" href="#top">ホーム</a></li>
+    <li><a href="symptoms.html">お悩み別</a></li>
+    <li><a href="price.html">料金・流れ</a></li>
+    <li><a href="about.html">院について</a></li>
+    <li><a href="access.html">アクセス・FAQ</a></li>
+  </ul></nav>
 </header>
 
-<main>
-  <div class="hero">
-    <img fetchpriority="high" decoding="async" width="2560" height="1441" src="images/hero.webp" alt="ひなた整体院の入口">
+<main id="top">
+  <div class="map">
     <div class="wrap">
-      <div class="copy">
-        <p class="sub">那覇市｜完全予約制の整体院</p>
+      <p class="q"><small>那覇市｜完全予約制の整体院</small>いま、どこがつらいですか？</p>
+      <div class="body">
+        <div class="pick l">
+          <button type="button" data-k="2" aria-pressed="false">頭<i></i></button>
+          <button type="button" data-k="0" aria-pressed="true">肩・首<i></i></button>
+          <button type="button" data-k="1" aria-pressed="false">腰<i></i></button>
+          <button type="button" data-k="3" aria-pressed="false">姿勢・猫背<i></i></button>
+        </div>
+        <div class="fig" aria-hidden="true">
+          <svg viewBox="0 0 200 340">
+            <circle class="part p2" cx="100" cy="42" r="28"/>
+            <rect class="part p0" x="62" y="74" width="76" height="34" rx="16"/>
+            <rect class="part p3" x="66" y="104" width="68" height="70" rx="14"/>
+            <rect class="part p1" x="68" y="168" width="64" height="44" rx="14"/>
+            <rect class="part p3" x="34" y="84" width="24" height="110" rx="12"/>
+            <rect class="part p3" x="142" y="84" width="24" height="110" rx="12"/>
+            <rect class="part p3" x="72" y="208" width="26" height="120" rx="13"/>
+            <rect class="part p3" x="102" y="208" width="26" height="120" rx="13"/>
+          </svg>
+        </div>
+        <div class="ans" id="ans" aria-live="polite"></div>
+      </div>
+      <p class="care">※図はイメージです。強い痛みやしびれがあるときは、先に医療機関へご相談ください。</p>
+    </div>
+  </div>
+
+  <div class="promise">
+    <div class="wrap grid">
+      <div>
         <h1>肩こりや腰痛のこと、<br>まずは20分、伺います。</h1>
-        <p class="lead">初回60分のうち、最初の20分はカウンセリングと検査に使います。体の状態を一緒に確かめます。そのうえで、あなたに合う施術と通う目安をお伝えします。</p>
-        <span class="offer">初回体験 60分 3,980円</span>
-        <div class="actions">
-          <a class="btn primary" href="#" data-link="line">LINEで初回予約</a>
-          <a class="btn ghost" href="tel:0980000000">電話で予約する　098-000-0000</a>
+        <p>初回60分のうち、最初の20分はカウンセリングと検査に使います。体の状態を一緒に確かめたうえで、あなたに合う施術と通う目安をお伝えします。</p>
+      </div>
+      <div class="offer">
+        <div class="t"><span>初回体験 60分</span><b>3,980<small>円</small></b></div>
+        <p class="s">カウンセリング・検査・施術。税込です。</p>
+        <div class="btns">
+          <a class="btn g" href="#" data-link="line">LINEで初回予約<small>24時間受付</small></a>
+          <a class="btn w" href="tel:0980000000">電話で予約する　098-000-0000</a>
         </div>
       </div>
     </div>
   </div>
 
-  
-<div class="pf-path"><a href="price.html"><img src="images/counseling.webp" alt="" loading="lazy" decoding="async" data-nopar>初回の流れと料金 →</a>
-<a href="access.html"><img src="images/hero.webp" alt="" loading="lazy" decoding="async" data-nopar>入口とアクセス →</a>
-</div>
-<section class="x-sec x-demo x-hinata" data-demo="4000,4000,4000,4000">
-    <div class="wrap">
-      <p class="label">01　お悩み</p>
-      <h2>こんな症状で、<br>お困りではありませんか。</h2>
-      <div class="x-grid">
-        <div class="x-stage"><svg viewBox="0 0 220 360" aria-hidden="true"><g class="body"><circle cx="110" cy="48" r="32"/><path d="M96 84h28v14c26 4 44 14 48 36l16 88c2 12-14 16-18 4l-20-76-4 62 6 130c1 16-24 17-26 2l-12-104h-8L94 344c-2 15-27 14-26-2l6-130-4-62-20 76c-4 12-20 8-18-4l16-88c4-22 22-32 48-36z"/></g><path class="spine" d="M110 90C122 120 98 160 110 200" pathLength="1"/><g class="pt p0"><circle cx="76" cy="112" r="13"/><circle cx="144" cy="112" r="13"/></g><g class="pt p1"><circle cx="110" cy="188" r="17"/></g><g class="pt p2"><circle cx="110" cy="38" r="15"/></g><g class="pt p3"><circle cx="110" cy="130" r="10"/></g></svg></div>
-        <div><div class="x-tabs" role="group" aria-label="表示を選ぶ"><button type="button" data-go="0" aria-pressed="false">肩・首</button><button type="button" data-go="1" aria-pressed="false">腰</button><button type="button" data-go="2" aria-pressed="false">頭</button><button type="button" data-go="3" aria-pressed="false">姿勢</button></div><div class="x-panels"><div data-panel="0"><b>肩こり・首のこり</b><p>デスクワークで、夕方には肩が重く、首が回らない。<br><a href="symptoms.html#shoulder">くわしく見る</a></p></div><div data-panel="1"><b>腰の痛み</b><p>立ち上がるとき、朝起きたときに腰が痛む。<br><a href="symptoms.html#back">くわしく見る</a></p></div><div data-panel="2"><b>頭痛</b><p>肩や首のこりとともに、頭が重くなる。<br><a href="symptoms.html#head">くわしく見る</a></p></div><div data-panel="3"><b>姿勢・猫背</b><p>写真に写る自分の姿勢が気になる。<br><a href="symptoms.html#posture">くわしく見る</a></p></div></div><button type="button" class="x-play" data-play>動きを止める</button><p class="x-note">※図はイメージです。強い痛みやしびれがあるときは、先に医療機関へご相談ください。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="tint">
-    <div class="wrap split">
+  <section class="time">
+    <div class="wrap grid">
       <div>
-        <p class="label">02　選ばれる理由</p>
-        <h2>最初の20分を、<br>いちばん大切にします。</h2>
-        <ul class="rows mt36 col1">
-          <li><div><h3>丁寧なカウンセリング</h3><p>お仕事や生活のこと、痛みが出る場面まで、じっくり伺います。</p></div></li>
-          <li><div><h3>体の状態を確かめる検査</h3><p>姿勢と動きを確認し、負担のかかっている場所を一緒に確かめます。</p></div></li>
-          <li><div><h3>通う目安を、先にお伝え</h3><p>無理に通わせません。回数と期間の見通しを、最初にご説明します。</p></div></li>
-        </ul>
+        <p class="tag">受付時間</p>
+        <h2 style="margin-top:10px">平日の夜も、<br>土曜日も開いています。</h2>
+        <p class="memo">完全予約制です。最終受付は19:00。日曜・祝日はお休みです。</p>
       </div>
-      <img class="land" width="1536" height="1024" src="images/counseling.webp" alt="院長が脊柱の模型で説明するカウンセリングの様子" loading="lazy" decoding="async">
+      <table class="tbl">
+        <thead><tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日・祝</th></tr></thead>
+        <tbody><tr><th>9:30〜20:00</th><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="x">休</td></tr></tbody>
+      </table>
     </div>
   </section>
 
-  <section>
-    <div class="wrap split rev mobfirst">
-      <img class="port" width="1122" height="1402" src="images/doctor.webp" alt="院長の比嘉誠" loading="lazy" decoding="async">
-      <div>
-        <p class="label">03　院長より</p>
-        <h2>「痛みの理由」を、<br>言葉で伝える<br>整体院に。</h2>
-        <p class="lead">ただ「揉んで終わり」にはしたくありません。なぜ痛むのか、どうすれば楽になるのか。ご自身が納得して通えるように、ひとつずつ、わかりやすくお話しします。</p>
-        <p class="note">院長　比嘉 誠（架空の人物）</p>
-        <div class="actions"><a class="btn ghost" href="about.html">院長・院内について</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="tint voice">
+  <section class="flow">
     <div class="wrap">
-      <p class="label">04　お客様の声</p>
-      <h2>通い始めた方の、<br>体の変化。</h2>
+      <p class="tag">はじめての方へ</p>
+      <h2 style="margin-top:10px">最初の20分を、いちばん大切にします。</h2>
+      <div class="grid">
+        <ol>
+          <li class="rv"><small>はじめの20分</small><b>丁寧なカウンセリング</b><p>お仕事や生活のこと、痛みが出る場面まで、じっくり伺います。</p></li>
+          <li class="rv"><small>続けて</small><b>体の状態を確かめる検査</b><p>姿勢と動きを確認し、負担のかかっている場所を一緒に確かめます。</p></li>
+          <li class="rv"><small>そのあと</small><b>体に合わせた施術</b><p>検査で分かったことをもとに、無理のない力で施術します。</p></li>
+          <li class="rv"><small>最後に</small><b>通う目安を、先にお伝え</b><p>無理に通わせません。回数と期間の見通しを、最初にご説明します。</p></li>
+        </ol>
+        <div class="pics">
+          <img class="rv" width="1440" height="960" src="images/counseling.webp" alt="院長が脊柱の模型で説明するカウンセリングの様子" loading="lazy" decoding="async">
+          <img class="rv" width="1440" height="960" src="images/treatment.webp" alt="施術の様子" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc">
+    <div class="wrap">
+      <div class="card">
+        <img class="rv" width="1122" height="1402" src="images/doctor.webp" alt="院長の比嘉誠" loading="lazy" decoding="async">
+        <div>
+          <p class="tag">院長より</p>
+          <h2>「痛みの理由」を、<br>言葉で伝える整体院に。</h2>
+          <p class="msg">ただ「揉んで終わり」にはしたくありません。なぜ痛むのか、どうすれば楽になるのか。ご自身が納得して通えるように、ひとつずつ、わかりやすくお話しします。</p>
+          <p class="sig"><b>比嘉 誠</b><span>院長（架空の人物）</span></p>
+          <a class="more" href="about.html">院長・院内についてくわしく見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="voice">
+    <div class="wrap">
+      <p class="tag">お客様の声</p>
+      <h2 style="margin-top:10px">通い始めた方の、体の変化。</h2>
       <ul>
-        <li><p>デスクワークの肩こりが、以前より軽くなりました。説明が丁寧で、安心して通えます。</p><span>30代・会社員（架空）</span></li>
-        <li><p>腰が不安で来ましたが、無理のない施術で、毎日の動きが楽になりました。</p><span>50代・自営業（架空）</span></li>
-        <li><p>通う回数の目安を先に教えてもらえて、続けやすかったです。</p><span>40代・主婦（架空）</span></li>
+        <li class="rv"><p>デスクワークの肩こりが、以前より軽くなりました。説明が丁寧で、安心して通えます。</p><span>30代・会社員（架空）</span></li>
+        <li class="rv"><p>腰が不安で来ましたが、無理のない施術で、毎日の動きが楽になりました。</p><span>50代・自営業（架空）</span></li>
+        <li class="rv"><p>通う回数の目安を先に教えてもらえて、続けやすかったです。</p><span>40代・主婦（架空）</span></li>
       </ul>
       <p class="note">※個人の感想です。効果を保証するものではありません。すべて架空の内容です。</p>
     </div>
   </section>
 
-  <section>
+  <section class="price" id="price">
     <div class="wrap">
-      <p class="label">05　料金</p>
-      <h2>はじめての方は、<br>体験からどうぞ。</h2>
-      <div class="price">
-        <div class="row"><div>初回体験<small>カウンセリング・検査・施術</small></div><span>60分</span><em>¥3,980</em></div>
-        <div class="row"><div>通常施術</div><span>60分</span><em>¥6,600</em></div>
-        <div class="row"><div>回数券（5回）<small>1回あたり ¥6,000（通常より ¥600 お得）</small></div><span>60分×5</span><em>¥30,000</em></div>
+      <p class="tag">料金</p>
+      <h2 style="margin-top:10px">はじめての方は、体験からどうぞ。</h2>
+      <div class="cards">
+        <div class="c first"><b>初回体験　60分</b><span class="y">3,980<small>円</small></span><p>カウンセリング・検査・施術</p></div>
+        <div class="c"><b>通常施術　60分</b><span class="y">6,600<small>円</small></span><p>2回目以降の料金です</p></div>
+        <div class="c"><b>回数券　5回</b><span class="y">30,000<small>円</small></span><p>1回あたり6,000円（通常より600円お得）</p></div>
       </div>
-      <p class="note">※料金は税込です。すべて架空の内容です。<a class="note-link" href="price.html">料金・施術の流れをくわしく見る</a></p>
+      <p class="note">※料金は税込です。すべて架空の内容です。</p>
+      <a class="more" href="price.html">料金・施術の流れをくわしく見る</a>
     </div>
   </section>
 
-  
-  <section class="detail-gallery" aria-labelledby="detail-gallery-title">
+  <section class="tour">
     <div class="wrap">
-      <h2 id="detail-gallery-title">はじめての方へ、院内をご案内</h2>
-      <p class="detail-lead">受付から施術室まで、来院前に場所の雰囲気をご覧いただけます。</p>
-      <div class="detail-grid">
-        <figure><img width="435" height="435" src="images/detail-reception.webp" alt="木のカウンターがある受付" loading="lazy" decoding="async"><figcaption>木のカウンターがある受付</figcaption></figure>
-        <figure><img width="436" height="435" src="images/detail-waiting.webp" alt="窓の光が入る待合" loading="lazy" decoding="async"><figcaption>窓の光が入る待合</figcaption></figure>
-        <figure><img width="435" height="435" src="images/detail-room.webp" alt="落ち着いた施術スペース" loading="lazy" decoding="async"><figcaption>落ち着いた施術スペース</figcaption></figure>
-        <figure><img width="436" height="435" src="images/detail-intake.webp" alt="最初にお話をうかがう席" loading="lazy" decoding="async"><figcaption>最初にお話をうかがう席</figcaption></figure>
-        <figure><img width="435" height="436" src="images/detail-towels.webp" alt="清潔なタオルと施術台" loading="lazy" decoding="async"><figcaption>清潔なタオルと施術台</figcaption></figure>
-        <figure><img width="436" height="436" src="images/detail-mirror.webp" alt="姿勢を確認する鏡" loading="lazy" decoding="async"><figcaption>姿勢を確認する鏡</figcaption></figure>
-        <figure><img width="435" height="436" src="images/detail-explanation.webp" alt="模型を使って説明する様子" loading="lazy" decoding="async"><figcaption>模型を使って説明する様子</figcaption></figure>
-        <figure><img width="436" height="436" src="images/detail-mat.webp" alt="セルフケアを確認するスペース" loading="lazy" decoding="async"><figcaption>セルフケアを確認するスペース</figcaption></figure>
+      <p class="tag">院内のご案内</p>
+      <h2 style="margin-top:10px">受付から施術室まで、来院前にご覧ください。</h2>
+      <div class="grid">
+        <figure class="rv"><img width="435" height="435" src="images/detail-reception.webp" alt="木のカウンターがある受付" loading="lazy" decoding="async"><figcaption>木のカウンターがある受付</figcaption></figure>
+        <figure class="rv"><img width="436" height="435" src="images/detail-waiting.webp" alt="窓の光が入る待合" loading="lazy" decoding="async"><figcaption>窓の光が入る待合</figcaption></figure>
+        <figure class="rv"><img width="436" height="435" src="images/detail-intake.webp" alt="最初にお話をうかがう席" loading="lazy" decoding="async"><figcaption>最初にお話をうかがう席</figcaption></figure>
+        <figure class="rv"><img width="436" height="436" src="images/detail-mirror.webp" alt="姿勢を確認する鏡" loading="lazy" decoding="async"><figcaption>姿勢を確認する鏡</figcaption></figure>
+        <figure class="rv"><img width="435" height="435" src="images/detail-room.webp" alt="落ち着いた施術スペース" loading="lazy" decoding="async"><figcaption>落ち着いた施術スペース</figcaption></figure>
+        <figure class="rv"><img width="435" height="436" src="images/detail-towels.webp" alt="清潔なタオルと施術台" loading="lazy" decoding="async"><figcaption>清潔なタオルと施術台</figcaption></figure>
+        <figure class="rv"><img width="435" height="436" src="images/detail-explanation.webp" alt="模型を使って説明する様子" loading="lazy" decoding="async"><figcaption>模型を使って説明する様子</figcaption></figure>
+        <figure class="rv"><img width="436" height="436" src="images/detail-mat.webp" alt="セルフケアを確認するスペース" loading="lazy" decoding="async"><figcaption>セルフケアを確認するスペース</figcaption></figure>
       </div>
-      <small>掲載写真は、架空の制作例に合わせたAI生成イメージです。</small>
+      <p class="note">掲載写真は、架空の制作例に合わせたAI生成イメージです。</p>
     </div>
   </section>
 
-  <section class="cta">
+  <section class="access" id="access">
     <div class="wrap">
-      <p class="label">06　ご予約</p>
-      <h2>まずは、今のお悩みを<br>聞かせてください。</h2>
-      <p class="lead">予約はLINEで、24時間受け付けています。お電話でも承ります。</p>
-      <div class="actions">
-        <a class="btn primary" href="#" data-link="line">LINEで初回予約</a>
-        <a class="btn ghost" href="tel:0980000000">電話で予約する　098-000-0000</a>
+      <p class="tag">アクセス</p>
+      <h2 style="margin-top:10px">バス停から徒歩3分。建物の前に停められます。</h2>
+      <div class="grid">
+        <img class="rv" width="1280" height="853" src="images/exterior.webp" alt="ひなた整体院の外観と、建物前の駐車スペース（2台分）" loading="lazy" decoding="async">
+        <div>
+          <dl>
+            <div><dt>住所</dt><dd>〒900-0000<br>沖縄県那覇市○○1-2-3　ひなたビル1階（架空）</dd></div>
+            <div><dt>電話</dt><dd><a href="tel:0980000000">098-000-0000</a>（架空）</dd></div>
+            <div><dt>受付時間</dt><dd>9:30〜20:00（最終受付 19:00）</dd></div>
+            <div><dt>定休日</dt><dd>日曜・祝日</dd></div>
+            <div><dt>駐車場</dt><dd>2台分あり（要予約）</dd></div>
+            <div><dt>アクセス</dt><dd>○○バス停から徒歩3分（架空）</dd></div>
+          </dl>
+          <div class="btns"><a class="btn g" href="#" data-link="line">LINEで初回予約</a><a class="btn w" href="#" data-link="map">地図で見る</a></div>
+        </div>
+      </div>
+      <div class="links">
+        <a href="symptoms.html">お悩み別<span>症状ごとの考え方</span></a>
+        <a href="price.html">料金・流れ<span>初回の進み方</span></a>
+        <a href="about.html">院について<span>院長と院内</span></a>
+        <a href="access.html">アクセス・FAQ<span>よくある質問</span></a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <nav><a href="index.html">ホーム</a><a href="symptoms.html">お悩み別</a><a href="price.html">料金・流れ</a><a href="about.html">院について</a><a href="access.html">アクセス・FAQ</a></nav>
-    このページは、架空の整体院「ひなた整体院」によるデザイン制作例です。住所・電話番号・料金・人物・お客様の声を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/#work-hinata-seitai-hp">制作サイト一覧へ戻る</a></p>
-  </div>
+  <div class="wrap">このページは、架空の整体院「ひなた整体院」によるデザイン制作例です。住所・電話番号・料金・人物・お客様の声を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/#work-hinata-seitai-hp">制作サイト一覧へ戻る</a></p></div>
 </footer>
 
-<nav class="bar" aria-label="ご予約"><a class="main" href="#" data-link="line">LINEで予約</a><a href="tel:0980000000">電話</a></nav>
+<nav class="bar" aria-label="ご予約"><a class="m" href="#" data-link="line">LINEで初回予約</a><a href="tel:0980000000">電話</a></nav>
+
 <script src="links.js" defer></script>
-<script src="motion.js" defer></script>
-<script src="extra.js" defer></script>
+<script>
+(function () {
+  var D = [
+    ['肩こり・首のこり', 'デスクワークで、夕方には肩が重く、首が回らない。', 'shoulder'],
+    ['腰の痛み', '立ち上がるとき、朝起きたときに腰が痛む。', 'back'],
+    ['頭痛', '肩や首のこりとともに、頭が重くなる。', 'head'],
+    ['姿勢・猫背', '写真に写る自分の姿勢が気になる。', 'posture']
+  ];
+  var ans = document.getElementById('ans');
+  var btns = [].slice.call(document.querySelectorAll('.pick button'));
+  function show(k) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', String(+b.dataset.k === k)); });
+    [].forEach.call(document.querySelectorAll('.fig .part'), function (p) { p.classList.toggle('on', p.classList.contains('p' + k)); });
+    ans.innerHTML = '<b>' + D[k][0] + '</b><p>' + D[k][1] + 'そんなときは、まず20分のカウンセリングで原因を一緒に探します。</p><a href="symptoms.html#' + D[k][2] + '">' + D[k][0] + 'についてくわしく見る</a>';
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { show(+b.dataset.k); }); });
+  show(0);
+  var els = [].slice.call(document.querySelectorAll('.rv'));
+  if (/noanim/.test(location.search) || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
+</script>
 </body>
 </html>
