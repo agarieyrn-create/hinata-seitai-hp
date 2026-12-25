@@ -279,7 +279,7 @@ main,.foot{margin-left:var(--rail)}
   .foot{padding:24px 20px 32px}
   .phead{padding:36px 20px 0}
   .phead .wideimg{margin-top:28px}
-  .sym{grid-template-columns:1fr;gap:12px;padding:36px 4px}
+  .sym{grid-template-columns:1fr;gap:12px;padding:36px 4px;scroll-margin-top:72px}
   .sym dl{grid-template-columns:1fr;gap:2px}
   .sym dd{margin-bottom:10px}
   .prof{grid-template-columns:1fr;gap:24px}
