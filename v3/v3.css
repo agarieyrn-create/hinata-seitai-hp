@@ -169,7 +169,7 @@ main,.foot{margin-left:var(--rail)}
 .sym h2 small{display:block;font-size:13px;color:var(--wood);font-weight:700;letter-spacing:.08em;margin-bottom:6px}
 .sym .when{font-family:"Klee One",serif;font-size:19px;font-weight:600;line-height:1.7}
 .sym p{margin-top:12px}
-.sym dl{margin-top:18px;display:grid;grid-template-columns:8em 1fr;gap:8px 16px;font-size:15px}
+.sym dl{margin-top:18px;display:grid;grid-template-columns:9.5em 1fr;gap:8px 16px;font-size:15px}
 .sym dt{color:var(--mute)}
 .sym:target{background:linear-gradient(var(--wall-l),var(--wall-l)) 0 0/100% 100% no-repeat}
 
