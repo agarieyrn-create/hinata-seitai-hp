@@ -13,95 +13,105 @@
 <meta property="og:url" content="https://agarieyrn-create.github.io/hinata-seitai-hp/price.html">
 <meta property="og:image" content="https://agarieyrn-create.github.io/hinata-seitai-hp/images/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232f7a5f'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%235f7d78'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="motion.css">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="seitai.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">ひなた整体院</a>
-    <nav>
-      <a href="index.html">ホーム</a>
-      <a href="symptoms.html">お悩み別</a>
-      <a class="cur" href="price.html">料金・流れ</a>
-      <a href="about.html">院について</a>
-      <a href="access.html">アクセス・FAQ</a>
-      <a class="btn-s" href="#" data-link="line">LINEで予約</a>
-    </nav>
+<aside class="rail">
+  <a class="logo" href="index.html"><b>ひなた<br>整体院</b><span>那覇市・完全予約制</span></a>
+  <nav aria-label="ページ"><ul><li><a href="index.html">ホーム</a></li><li><a href="symptoms.html">お悩み別</a></li><li><a href="price.html" class="cur" aria-current="page">料金・流れ</a></li><li><a href="about.html">院について</a></li><li><a href="access.html">アクセス・FAQ</a></li></ul></nav>
+  <div class="contact">
+    <a class="tel" href="tel:0980000000">098-000-0000</a>
+    <small>受付 9:30〜20:00<br>日曜・祝日休み</small>
+    <a class="btn wide" href="#" data-link="line">LINEで予約</a>
   </div>
+</aside>
+<header class="mtop">
+  <a class="logo" href="index.html">ひなた整体院<span>那覇市・完全予約制</span></a>
+  <details><summary>メニュー</summary><nav aria-label="ページ"><ul><li><a href="index.html">ホーム</a></li><li><a href="symptoms.html">お悩み別</a></li><li><a href="price.html" class="cur">料金・流れ</a></li><li><a href="about.html">院について</a></li><li><a href="access.html">アクセス・FAQ</a></li></ul></nav></details>
 </header>
-
 <main>
-  <div class="wrap pagehead">
-    <p class="label">PRICE &amp; FLOW</p>
-    <h1>料金・施術の流れ</h1>
-    <p class="lead">はじめての方は、初回体験からご利用ください。料金はすべて税込です。</p>
+<div class="phead">
+  <p class="crumb"><a href="index.html">ホーム</a>　/　料金・流れ</p>
+  <h1>料金と、<br>はじめての日の流れ。</h1>
+  <p>はじめての方は、初回体験からご利用ください。</p>
+  <img class="wideimg" src="images/counseling.webp" alt="背骨の模型を使って体の状態を説明する院長" width="1440" height="960" style="object-position:50% 35%">
+</div>
+<section class="sec" style="padding-top:72px">
+  <div class="hd2 rv"><h2>料金</h2><p>すべて税込です。お支払いは現金・各種キャッシュレスを想定しています。</p></div>
+  <table class="price rv">
+    <tr class="first"><th>初回体験<small>カウンセリング・検査・施術。1回限り</small></th><td class="m">60分</td><td class="y">3,980<small>円</small></td></tr>
+    <tr><th>通常施術<small>2回目以降</small></th><td class="m">60分</td><td class="y">6,600<small>円</small></td></tr>
+    <tr><th>骨盤ケア<small>骨盤まわりを中心に整えます</small></th><td class="m">60分</td><td class="y">7,700<small>円</small></td></tr>
+    <tr><th>回数券 5回<small>1回あたり6,000円（通常より600円お得）・有効期限6か月</small></th><td class="m">60分×5</td><td class="y">30,000<small>円</small></td></tr>
+  </table>
+  <p class="note">※すべて架空の内容です。</p>
+</section>
+<section class="sec">
+  <div class="hd2 rv"><h2>はじめての日の60分</h2><p>ご予約はLINEか電話で。ご希望の日時と、つらい場所をお知らせください。</p></div>
+  <div class="rv"><div class="ruler" role="img" aria-label="初回60分の内訳。受付と問診票5分、カウンセリング20分、検査5分、施術25分、通う目安のご説明5分">
+  <div class="bar">
+    <div style="flex:5" data-s="受">受付</div>
+    <div class="k" style="flex:20" data-s="カウンセリング">カウンセリング</div>
+    <div style="flex:5" data-s="検">検査</div>
+    <div class="k" style="flex:25" data-s="施術">施術</div>
+    <div style="flex:5" data-s="目">目安</div>
   </div>
+  <div class="ticks"><span>0分</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60分</span></div>
+  <ul class="legend">
+    <li><b>0〜5分</b>受付・問診票</li>
+    <li><b>5〜25分</b>カウンセリング（生活やお仕事、痛む場面）</li>
+    <li><b>25〜30分</b>姿勢と動きの検査</li>
+    <li><b>30〜55分</b>体に合わせた施術</li>
+    <li><b>55〜60分</b>通う回数と期間の目安</li>
+  </ul>
+</div>
+</div>
+  <div class="steps3">
+    <div class="rv"><img src="images/detail-intake.webp" alt="最初にお話をうかがう席" loading="lazy" width="436" height="435" style="aspect-ratio:3/2"><h3>受付・カウンセリング<small>25分</small></h3><p>問診票を書いていただいたあと、症状が出る場面や生活習慣をうかがいます。</p></div>
+    <div class="rv"><img src="images/detail-mirror.webp" alt="姿勢を確かめる鏡" loading="lazy" width="436" height="436" style="aspect-ratio:3/2"><h3>検査<small>5分</small></h3><p>鏡の前で姿勢と動きを確かめ、体の状態をご説明します。</p></div>
+    <div class="rv"><img src="images/treatment.webp" alt="施術の様子" loading="lazy" width="1440" height="960"><h3>施術と目安のご説明<small>30分</small></h3><p>無理のない範囲で整え、最後に回数と期間の見通しをお伝えします。</p></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="hd2 rv"><h2>来院前に、知っておきたいこと。</h2></div>
+  <dl class="before rv">
+    <div><dt>服装</dt><dd>動きやすい服装でお越しください。着替えもご用意しています。</dd></div>
+    <div><dt>キャンセル</dt><dd>前日までにご連絡ください。当日のご連絡は、お電話でお願いします。</dd></div>
+    <div><dt>ご注意</dt><dd>強い痛み・しびれ・発熱がある場合や、妊娠中の方は、事前にご相談ください。</dd></div>
+  </dl>
+</section>
 
-  <section class="sec-t24">
-    <div class="wrap">
-      <div class="price mt0">
-        <div class="row"><div>初回体験<small>カウンセリング・検査・施術。1回限り</small></div><span>60分</span><em>¥3,980</em></div>
-        <div class="row"><div>通常施術</div><span>60分</span><em>¥6,600</em></div>
-        <div class="row"><div>骨盤ケア</div><span>60分</span><em>¥7,700</em></div>
-        <div class="row"><div>回数券（5回）<small>1回あたり ¥6,000（通常より ¥600 お得）・有効期限 6か月</small></div><span>60分×5</span><em>¥30,000</em></div>
-      </div>
-      <p class="note">※すべて架空の内容です。お支払いは現金・各種キャッシュレスを想定しています。</p>
-    </div>
-  </section>
-
-  <section class="tint">
-    <div class="wrap split rev">
-      <div>
-        <p class="label">FLOW</p>
-        <h2>初回の流れ</h2>
-        <ol class="steps">
-          <li><b>ご予約（LINE・電話）</b><span>ご希望の日時とお悩みを、お知らせください。</span></li>
-          <li><b>カウンセリング（約20分）</b><span>症状が出る場面や、生活習慣を伺います。</span></li>
-          <li><b>検査</b><span>姿勢と動きを確認し、体の状態をご説明します。</span></li>
-          <li><b>施術（約35分）</b><span>状態に合わせて、無理のない範囲で整えます。</span></li>
-          <li><b>通う目安のご案内</b><span>回数と期間の見通しをお伝えします。無理なおすすめはしません。</span></li>
-        </ol>
-      </div>
-      <img class="land" width="1536" height="1024" src="images/room.webp" alt="白いシーツの施術ベッドがある個室の施術室" loading="lazy" decoding="async">
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <p class="label">NOTICE</p>
-      <h2>ご来院前に</h2>
-      <ul class="rows kv200">
-        <li><h3>服装</h3><p>動きやすい服装でお越しください。着替えもご用意しています。</p></li>
-        <li><h3>キャンセル</h3><p>前日までにご連絡ください。当日のご連絡は、お電話でお願いします。</p></li>
-        <li><h3>ご注意</h3><p>強い痛み・しびれ・発熱がある場合や、妊娠中の方は、事前にご相談ください。</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="cta">
-    <div class="wrap">
-      <h2>初回体験の<br>ご予約はこちら。</h2>
-      <div class="actions">
-        <a class="btn primary" href="#" data-link="line">LINEで初回予約</a>
-        <a class="btn ghost" href="tel:0980000000">電話で予約する　098-000-0000</a>
-      </div>
-    </div>
-  </section>
+<section class="end rv">
+  <div>
+    <h2>まずは、つらい場所を<br>聞かせてください。</h2>
+    <p>初回体験は60分 3,980円（税込）。LINEは24時間、お電話は9:30〜20:00に受け付けています。</p>
+  </div>
+  <div class="btns">
+    <a class="btn" href="#" data-link="line">LINEで初回予約 <small>24時間受付</small></a>
+    <a class="btn ghost" href="tel:0980000000">電話する　098-000-0000</a>
+  </div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <nav><a href="index.html">ホーム</a><a href="symptoms.html">お悩み別</a><a href="price.html">料金・流れ</a><a href="about.html">院について</a><a href="access.html">アクセス・FAQ</a></nav>
-    このページは、架空の整体院「ひなた整体院」によるデザイン制作例です。掲載情報はすべて架空で、画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/">制作サイト一覧へ戻る</a></p>
-  </div>
+<footer class="foot">
+  このページは、架空の整体院「ひなた整体院」によるデザイン制作例です。住所・電話番号・料金・人物・お客様の声を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<br>
+  <a href="https://agarieyrn-create.github.io/#work-hinata-seitai-hp">制作サイト一覧へ戻る</a>
 </footer>
-<nav class="bar" aria-label="ご予約"><a class="main" href="#" data-link="line">LINEで予約</a><a href="tel:0980000000">電話</a></nav>
+<nav class="mbar" aria-label="ご予約"><a href="#" data-link="line">LINEで初回予約</a><a href="tel:0980000000">電話する</a></nav>
 <script src="links.js" defer></script>
-<script src="motion.js" defer></script>
+<script>
+(function () {
+  var els = [].slice.call(document.querySelectorAll('.rv'));
+  if (/noanim/.test(location.search) || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
+</script>
 </body>
 </html>

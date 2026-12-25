@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja" class="home">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,188 +13,166 @@
 <meta property="og:url" content="https://agarieyrn-create.github.io/hinata-seitai-hp/">
 <meta property="og:image" content="https://agarieyrn-create.github.io/hinata-seitai-hp/images/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232f7a5f'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"ひなた整体院（架空）","address":{"@type":"PostalAddress","addressRegion":"沖縄県","addressLocality":"那覇市","streetAddress":"○○1-2-3"},"telephone":"098-000-0000","openingHours":"Mo-Sa 09:30-20:00"}
 </script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%235f7d78'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="motion.css">
-<link rel="preload" as="image" href="images/hero.webp">
-<link rel="stylesheet" href="extra.css">
-
-<style>
-.detail-gallery{background:#f6f1e8;color:#2a3734;padding:clamp(42px,7vw,92px) 0}
-.detail-gallery .detail-lead{margin:0 0 24px;max-width:64ch;line-height:1.75}
-.detail-gallery .detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
-.detail-gallery figure{margin:0;min-width:0}
-.detail-gallery figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
-.detail-gallery figcaption{padding:8px 0 0;font-size:.88rem;line-height:1.45;letter-spacing:.03em}
-.detail-gallery small{display:block;margin-top:18px;font-size:.73rem}
-@media(max-width:720px){.detail-gallery .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<style>
-h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
-.pf-path{background:#f4f7fa;color:#252b28;font:500 15px/1.55 system-ui,sans-serif;padding:18px 5%;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 4vw;position:relative;z-index:1}
-.pf-path a,a.pf-home{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:inherit;font:inherit;text-decoration:none}
-.pf-path a:hover,a.pf-home:hover{text-decoration:underline;text-underline-offset:5px}
-.pf-path a img{position:static;width:clamp(78px,9vw,130px);height:auto;aspect-ratio:1.6;object-fit:cover;opacity:1}
-a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
-</style>
-<style>
-.pf-path{background:#faf6ea;color:#443623;padding:clamp(18px,3vw,38px) 5%;gap:10px clamp(22px,5vw,90px);font-weight:700}
-.pf-path a:not(.pf-home){font-size:clamp(14px,1.35vw,18px);min-height:48px;line-height:1.6;letter-spacing:.025em}
-.pf-path a img{width:clamp(90px,11vw,160px);}
-.pf-path a:focus-visible,.pf-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-@media(max-width:720px){.pf-path{gap:6px 18px}.pf-path a img{width:23%;max-width:78px}.pf-path a:not(.pf-home){font-size:14px}.pf-path a:has(img)+a:has(img){padding-top:8px;border-top:1px solid #8884}}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
-</style></head>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="seitai.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">ひなた整体院</a>
-    <nav>
-      <a class="cur" href="index.html">ホーム</a>
-      <a href="symptoms.html">お悩み別</a>
-      <a href="price.html">料金・流れ</a>
-      <a href="about.html">院について</a>
-      <a href="access.html">アクセス・FAQ</a>
-      <a class="btn-s" href="#" data-link="line">LINEで予約</a>
-    </nav>
+<aside class="rail">
+  <a class="logo" href="index.html"><b>ひなた<br>整体院</b><span>那覇市・完全予約制</span></a>
+  <nav aria-label="ページ"><ul><li><a href="index.html" class="cur" aria-current="page">ホーム</a></li><li><a href="symptoms.html">お悩み別</a></li><li><a href="price.html">料金・流れ</a></li><li><a href="about.html">院について</a></li><li><a href="access.html">アクセス・FAQ</a></li></ul></nav>
+  <div class="contact">
+    <a class="tel" href="tel:0980000000">098-000-0000</a>
+    <small>受付 9:30〜20:00<br>日曜・祝日休み</small>
+    <a class="btn wide" href="#" data-link="line">LINEで予約</a>
   </div>
+</aside>
+<header class="mtop">
+  <a class="logo" href="index.html">ひなた整体院<span>那覇市・完全予約制</span></a>
+  <details><summary>メニュー</summary><nav aria-label="ページ"><ul><li><a href="index.html" class="cur">ホーム</a></li><li><a href="symptoms.html">お悩み別</a></li><li><a href="price.html">料金・流れ</a></li><li><a href="about.html">院について</a></li><li><a href="access.html">アクセス・FAQ</a></li></ul></nav></details>
 </header>
+<main id="top">
 
-<main>
-  <div class="hero">
-    <img fetchpriority="high" decoding="async" width="2560" height="1441" src="images/hero.webp" alt="ひなた整体院の入口">
-    <div class="wrap">
-      <div class="copy">
-        <p class="sub">那覇市｜完全予約制の整体院</p>
-        <h1>肩こりや腰痛のこと、<br>まずは20分、伺います。</h1>
-        <p class="lead">初回60分のうち、最初の20分はカウンセリングと検査に使います。体の状態を一緒に確かめます。そのうえで、あなたに合う施術と通う目安をお伝えします。</p>
-        <span class="offer">初回体験 60分 3,980円</span>
-        <div class="actions">
-          <a class="btn primary" href="#" data-link="line">LINEで初回予約</a>
-          <a class="btn ghost" href="tel:0980000000">電話で予約する　098-000-0000</a>
-        </div>
-      </div>
-    </div>
+<section class="hero">
+  <div class="copy">
+    <h1>痛みの理由を、<br>ことばで。</h1>
+    <p class="lead"><b>那覇市の整体院</b>初回は60分。<br>はじめの20分は、<br>お話をうかがいます。</p>
   </div>
+  <div class="pics">
+    <img class="main" src="images/hero.webp" alt="木の扉と植物のある、ひなた整体院の入口" width="2560" height="1441" fetchpriority="high">
+    <figure class="person"><img src="images/counseling.webp" alt="背骨の模型を使って、体の状態を説明する院長" width="1440" height="960" style="object-position:68% 30%"><p><b>院長　比嘉 誠</b><br>施術はすべて院長が担当します。</p></figure>
+  </div>
+</section>
 
-  
-<div class="pf-path"><a href="price.html"><img src="images/counseling.webp" alt="" loading="lazy" decoding="async" data-nopar>初回の流れと料金 →</a>
-<a href="access.html"><img src="images/hero.webp" alt="" loading="lazy" decoding="async" data-nopar>入口とアクセス →</a>
+<dl class="facts">
+  <div><dt>はじめての方</dt><dd>初回体験 60分 3,980円<small>カウンセリング・検査・施術（税込）</small></dd></div>
+  <div><dt>受付時間</dt><dd>9:30〜20:00<small>最終受付19:00・日曜祝日休み</small></dd></div>
+  <div><dt>アクセス</dt><dd>○○バス停から徒歩3分<small>建物前に駐車2台（要予約）</small></dd></div>
+  <div class="go"><a class="btn" href="#" data-link="line">LINEで予約</a></div>
+</dl>
+
+<section class="sec">
+  <div class="hd2 rv"><h2>どこが、つらいですか。</h2><p>よくご相談いただく4つです。当てはまるものから、当院での向き合い方をご覧いただけます。</p></div>
+  <div class="trouble">
+    <ul class="tlist rv"><li><a href="symptoms.html#shoulder"><b>肩こり・首</b><span>夕方になると肩が重い。首が回りにくい。</span><i>くわしく</i></a></li><li><a href="symptoms.html#back"><b>腰の痛み</b><span>立ち上がるとき、朝の動き出しに痛む。</span><i>くわしく</i></a></li><li><a href="symptoms.html#head"><b>頭痛</b><span>肩や首のこりと一緒に、頭が重くなる。</span><i>くわしく</i></a></li><li><a href="symptoms.html#posture"><b>姿勢・猫背</b><span>写真に写る自分の姿勢が気になる。</span><i>くわしく</i></a></li></ul>
+    <figure class="rv"><img src="images/treatment.webp" alt="院長が背中の状態を確かめながら施術する様子" loading="lazy" width="1440" height="960"><figcaption>強く押すことはしません。痛みや心地よさを、その都度うかがいながら進めます。</figcaption></figure>
+  </div>
+  <p class="note">※医療行為ではありません。強い痛みやしびれ、けがの疑いがある場合は、先に医療機関へご相談ください。</p>
+</section>
+
+<section class="sec">
+  <div class="hd2 rv"><h2>はじめての60分は、<br>こう過ごします。</h2><p>施術に入る前に、半分近くの時間をお話と検査に使います。何をされるのか分からないまま、横になることはありません。</p></div>
+  <div class="rv"><div class="ruler" role="img" aria-label="初回60分の内訳。受付と問診票5分、カウンセリング20分、検査5分、施術25分、通う目安のご説明5分">
+  <div class="bar">
+    <div style="flex:5" data-s="受">受付</div>
+    <div class="k" style="flex:20" data-s="カウンセリング">カウンセリング</div>
+    <div style="flex:5" data-s="検">検査</div>
+    <div class="k" style="flex:25" data-s="施術">施術</div>
+    <div style="flex:5" data-s="目">目安</div>
+  </div>
+  <div class="ticks"><span>0分</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60分</span></div>
+  <ul class="legend">
+    <li><b>0〜5分</b>受付・問診票</li>
+    <li><b>5〜25分</b>カウンセリング（生活やお仕事、痛む場面）</li>
+    <li><b>25〜30分</b>姿勢と動きの検査</li>
+    <li><b>30〜55分</b>体に合わせた施術</li>
+    <li><b>55〜60分</b>通う回数と期間の目安</li>
+  </ul>
 </div>
-<section class="x-sec x-demo x-hinata" data-demo="4000,4000,4000,4000">
-    <div class="wrap">
-      <p class="label">01　お悩み</p>
-      <h2>こんな症状で、<br>お困りではありませんか。</h2>
-      <div class="x-grid">
-        <div class="x-stage"><svg viewBox="0 0 220 360" aria-hidden="true"><g class="body"><circle cx="110" cy="48" r="32"/><path d="M96 84h28v14c26 4 44 14 48 36l16 88c2 12-14 16-18 4l-20-76-4 62 6 130c1 16-24 17-26 2l-12-104h-8L94 344c-2 15-27 14-26-2l6-130-4-62-20 76c-4 12-20 8-18-4l16-88c4-22 22-32 48-36z"/></g><path class="spine" d="M110 90C122 120 98 160 110 200" pathLength="1"/><g class="pt p0"><circle cx="76" cy="112" r="13"/><circle cx="144" cy="112" r="13"/></g><g class="pt p1"><circle cx="110" cy="188" r="17"/></g><g class="pt p2"><circle cx="110" cy="38" r="15"/></g><g class="pt p3"><circle cx="110" cy="130" r="10"/></g></svg></div>
-        <div><div class="x-tabs" role="group" aria-label="表示を選ぶ"><button type="button" data-go="0" aria-pressed="false">肩・首</button><button type="button" data-go="1" aria-pressed="false">腰</button><button type="button" data-go="2" aria-pressed="false">頭</button><button type="button" data-go="3" aria-pressed="false">姿勢</button></div><div class="x-panels"><div data-panel="0"><b>肩こり・首のこり</b><p>デスクワークで、夕方には肩が重く、首が回らない。<br><a href="symptoms.html#shoulder">くわしく見る</a></p></div><div data-panel="1"><b>腰の痛み</b><p>立ち上がるとき、朝起きたときに腰が痛む。<br><a href="symptoms.html#back">くわしく見る</a></p></div><div data-panel="2"><b>頭痛</b><p>肩や首のこりとともに、頭が重くなる。<br><a href="symptoms.html#head">くわしく見る</a></p></div><div data-panel="3"><b>姿勢・猫背</b><p>写真に写る自分の姿勢が気になる。<br><a href="symptoms.html#posture">くわしく見る</a></p></div></div><button type="button" class="x-play" data-play>動きを止める</button><p class="x-note">※図はイメージです。強い痛みやしびれがあるときは、先に医療機関へご相談ください。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="tint">
-    <div class="wrap split">
-      <div>
-        <p class="label">02　選ばれる理由</p>
-        <h2>最初の20分を、<br>いちばん大切にします。</h2>
-        <ul class="rows mt36 col1">
-          <li><div><h3>丁寧なカウンセリング</h3><p>お仕事や生活のこと、痛みが出る場面まで、じっくり伺います。</p></div></li>
-          <li><div><h3>体の状態を確かめる検査</h3><p>姿勢と動きを確認し、負担のかかっている場所を一緒に確かめます。</p></div></li>
-          <li><div><h3>通う目安を、先にお伝え</h3><p>無理に通わせません。回数と期間の見通しを、最初にご説明します。</p></div></li>
-        </ul>
-      </div>
-      <img class="land" width="1536" height="1024" src="images/counseling.webp" alt="院長が脊柱の模型で説明するカウンセリングの様子" loading="lazy" decoding="async">
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap split rev mobfirst">
-      <img class="port" width="1122" height="1402" src="images/doctor.webp" alt="院長の比嘉誠" loading="lazy" decoding="async">
-      <div>
-        <p class="label">03　院長より</p>
-        <h2>「痛みの理由」を、<br>言葉で伝える<br>整体院に。</h2>
-        <p class="lead">ただ「揉んで終わり」にはしたくありません。なぜ痛むのか、どうすれば楽になるのか。ご自身が納得して通えるように、ひとつずつ、わかりやすくお話しします。</p>
-        <p class="note">院長　比嘉 誠（架空の人物）</p>
-        <div class="actions"><a class="btn ghost" href="about.html">院長・院内について</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="tint voice">
-    <div class="wrap">
-      <p class="label">04　お客様の声</p>
-      <h2>通い始めた方の、<br>体の変化。</h2>
-      <ul>
-        <li><p>デスクワークの肩こりが、以前より軽くなりました。説明が丁寧で、安心して通えます。</p><span>30代・会社員（架空）</span></li>
-        <li><p>腰が不安で来ましたが、無理のない施術で、毎日の動きが楽になりました。</p><span>50代・自営業（架空）</span></li>
-        <li><p>通う回数の目安を先に教えてもらえて、続けやすかったです。</p><span>40代・主婦（架空）</span></li>
-      </ul>
-      <p class="note">※個人の感想です。効果を保証するものではありません。すべて架空の内容です。</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <p class="label">05　料金</p>
-      <h2>はじめての方は、<br>体験からどうぞ。</h2>
-      <div class="price">
-        <div class="row"><div>初回体験<small>カウンセリング・検査・施術</small></div><span>60分</span><em>¥3,980</em></div>
-        <div class="row"><div>通常施術</div><span>60分</span><em>¥6,600</em></div>
-        <div class="row"><div>回数券（5回）<small>1回あたり ¥6,000（通常より ¥600 お得）</small></div><span>60分×5</span><em>¥30,000</em></div>
-      </div>
-      <p class="note">※料金は税込です。すべて架空の内容です。<a class="note-link" href="price.html">料金・施術の流れをくわしく見る</a></p>
-    </div>
-  </section>
-
-  
-  <section class="detail-gallery" aria-labelledby="detail-gallery-title">
-    <div class="wrap">
-      <h2 id="detail-gallery-title">はじめての方へ、院内をご案内</h2>
-      <p class="detail-lead">受付から施術室まで、来院前に場所の雰囲気をご覧いただけます。</p>
-      <div class="detail-grid">
-        <figure><img width="435" height="435" src="images/detail-reception.webp" alt="木のカウンターがある受付" loading="lazy" decoding="async"><figcaption>木のカウンターがある受付</figcaption></figure>
-        <figure><img width="436" height="435" src="images/detail-waiting.webp" alt="窓の光が入る待合" loading="lazy" decoding="async"><figcaption>窓の光が入る待合</figcaption></figure>
-        <figure><img width="435" height="435" src="images/detail-room.webp" alt="落ち着いた施術スペース" loading="lazy" decoding="async"><figcaption>落ち着いた施術スペース</figcaption></figure>
-        <figure><img width="436" height="435" src="images/detail-intake.webp" alt="最初にお話をうかがう席" loading="lazy" decoding="async"><figcaption>最初にお話をうかがう席</figcaption></figure>
-        <figure><img width="435" height="436" src="images/detail-towels.webp" alt="清潔なタオルと施術台" loading="lazy" decoding="async"><figcaption>清潔なタオルと施術台</figcaption></figure>
-        <figure><img width="436" height="436" src="images/detail-mirror.webp" alt="姿勢を確認する鏡" loading="lazy" decoding="async"><figcaption>姿勢を確認する鏡</figcaption></figure>
-        <figure><img width="435" height="436" src="images/detail-explanation.webp" alt="模型を使って説明する様子" loading="lazy" decoding="async"><figcaption>模型を使って説明する様子</figcaption></figure>
-        <figure><img width="436" height="436" src="images/detail-mat.webp" alt="セルフケアを確認するスペース" loading="lazy" decoding="async"><figcaption>セルフケアを確認するスペース</figcaption></figure>
-      </div>
-      <small>掲載写真は、架空の制作例に合わせたAI生成イメージです。</small>
-    </div>
-  </section>
-
-  <section class="cta">
-    <div class="wrap">
-      <p class="label">06　ご予約</p>
-      <h2>まずは、今のお悩みを<br>聞かせてください。</h2>
-      <p class="lead">予約はLINEで、24時間受け付けています。お電話でも承ります。</p>
-      <div class="actions">
-        <a class="btn primary" href="#" data-link="line">LINEで初回予約</a>
-        <a class="btn ghost" href="tel:0980000000">電話で予約する　098-000-0000</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav><a href="index.html">ホーム</a><a href="symptoms.html">お悩み別</a><a href="price.html">料金・流れ</a><a href="about.html">院について</a><a href="access.html">アクセス・FAQ</a></nav>
-    このページは、架空の整体院「ひなた整体院」によるデザイン制作例です。住所・電話番号・料金・人物・お客様の声を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/#work-hinata-seitai-hp">制作サイト一覧へ戻る</a></p>
+</div>
+  <div class="steps3">
+    <div class="rv"><img src="images/detail-intake.webp" alt="最初にお話をうかがう、窓辺の席" loading="lazy" width="436" height="435" style="aspect-ratio:3/2"><h3>カウンセリング<small>20分</small></h3><p>窓辺の席で、お仕事や生活、痛みが出る場面まで、じっくりうかがいます。模型を使って、いまの体の状態もご説明します。</p></div>
+    <div class="rv"><img src="images/detail-room.webp" alt="落ち着いた施術スペース" loading="lazy" width="435" height="435" style="aspect-ratio:3/2"><h3>施術<small>25分</small></h3><p>検査で分かったことをもとに、無理のない力で整えます。施術スペースは一人ずつのご案内です。</p></div>
+    <div class="rv"><img src="images/detail-explanation.webp" alt="背骨の模型を指しながら説明している様子" loading="lazy" width="435" height="436" style="aspect-ratio:3/2"><h3>通う目安のご説明<small>5分</small></h3><p>回数と期間の見通しを、最初にお伝えします。無理に通っていただくことはありません。</p></div>
   </div>
-</footer>
+</section>
 
-<nav class="bar" aria-label="ご予約"><a class="main" href="#" data-link="line">LINEで予約</a><a href="tel:0980000000">電話</a></nav>
+<section class="sec tint">
+  <div class="letter">
+    <img class="rv" src="images/doctor.webp" alt="院長の比嘉誠" loading="lazy" width="1122" height="1402">
+    <div class="txt rv">
+            <h2>「揉んで終わり」に、<br>したくありません。</h2>
+      <p>なぜ痛むのか、どうすれば楽になるのか。ご自身が納得して通えるように、ひとつずつ、わかりやすくお話しします。</p>
+      <p>整体院で10年以上働くなかで、「理由が分からないまま通うのが不安だった」という声を何度も聞きました。小さな不安も、遠慮なくお話しください。</p>
+      <p class="sign"><b>比嘉 誠</b>院長（架空の人物）</p>
+      <p class="more"><a class="btn ghost" href="about.html">院長と院内について</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="hd2 rv"><h2>来院前に、院内をご覧ください。</h2></div>
+  <div class="gallery rv"><figure><img src="images/room.webp" alt="窓の光が入る、落ち着いた施術スペース" loading="lazy" width="1440" height="960"><figcaption>施術スペース。完全予約制なので、ほかの方と重なりません。</figcaption></figure><figure><img src="images/detail-reception.webp" alt="木のカウンターの受付" loading="lazy" width="436" height="436"><figcaption>木のカウンターの受付</figcaption></figure><figure><img src="images/detail-waiting.webp" alt="窓の光が入る待合" loading="lazy" width="436" height="436"><figcaption>窓の光が入る待合</figcaption></figure><figure><img src="images/detail-mirror.webp" alt="姿勢を確かめる鏡" loading="lazy" width="436" height="436"><figcaption>姿勢を確かめる鏡</figcaption></figure><figure><img src="images/detail-towels.webp" alt="清潔なタオルと施術ベッド" loading="lazy" width="436" height="436"><figcaption>清潔なタオルと施術ベッド</figcaption></figure></div>
+</section>
+
+<section class="sec">
+  <div class="hd2 rv"><h2>料金は、先にお伝えします。</h2><p>すべて税込です。初回の方は、初回体験からご利用ください。</p></div>
+  <table class="price rv">
+    <tr class="first"><th>初回体験<small>カウンセリング・検査・施術。1回限り</small></th><td class="m">60分</td><td class="y">3,980<small>円</small></td></tr>
+    <tr><th>通常施術<small>2回目以降</small></th><td class="m">60分</td><td class="y">6,600<small>円</small></td></tr>
+    <tr><th>回数券 5回<small>1回あたり6,000円・有効期限6か月</small></th><td class="m">60分×5</td><td class="y">30,000<small>円</small></td></tr>
+  </table>
+  <p class="note"><a href="price.html">骨盤ケアなど、ほかのメニューと初回の流れを見る</a>　※すべて架空の内容です。</p>
+</section>
+
+<section class="sec">
+  <div class="hd2 rv"><h2>通い始めた方の声</h2></div>
+  <div class="voices rv">
+    <blockquote>デスクワークの肩こりが、以前より軽くなりました。理由を説明してもらえるので、安心して通えます。<cite>30代・会社員（架空）</cite></blockquote>
+    <blockquote>腰が不安で来ましたが、強く押されることがなく、毎日の動きが楽になりました。<cite>50代・自営業（架空）</cite></blockquote>
+    <blockquote>通う回数の目安を最初に教えてもらえて、続けやすかったです。<cite>40代・主婦（架空）</cite></blockquote>
+  </div>
+  <p class="note">※個人の感想です。効果を保証するものではありません。すべて架空の内容です。</p>
+</section>
+
+<section class="sec">
+  <div class="hd2 rv"><h2>バス停から徒歩3分。<br>建物の前に停められます。</h2></div>
+  <div class="access">
+    <figure class="rv"><img src="images/exterior.webp" alt="ひなた整体院の外観と、建物前の駐車スペース（2台分）" loading="lazy" width="1280" height="853"><figcaption>白い壁と木の扉が目印です。駐車場は建物の前に2台分あります。</figcaption></figure>
+    <div class="rv">
+      <dl class="dl">
+        <div><dt>住所</dt><dd>沖縄県那覇市○○1-2-3<br>ひなたビル1階（架空）</dd></div>
+        <div><dt>受付時間</dt><dd>9:30〜20:00（最終受付 19:00）</dd></div>
+        <div><dt>定休日</dt><dd>日曜・祝日</dd></div>
+        <div><dt>駐車場</dt><dd>2台分あり（ご予約時にお伝えください）</dd></div>
+      </dl>
+      <div class="btns"><a class="btn ghost" href="#" data-link="map">地図で見る</a><a class="btn ghost" href="access.html">よくある質問</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="end rv">
+  <div>
+    <h2>まずは、つらい場所を<br>聞かせてください。</h2>
+    <p>初回体験は60分 3,980円（税込）。LINEは24時間、お電話は9:30〜20:00に受け付けています。</p>
+  </div>
+  <div class="btns">
+    <a class="btn" href="#" data-link="line">LINEで初回予約 <small>24時間受付</small></a>
+    <a class="btn ghost" href="tel:0980000000">電話する　098-000-0000</a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  このページは、架空の整体院「ひなた整体院」によるデザイン制作例です。住所・電話番号・料金・人物・お客様の声を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<br>
+  <a href="https://agarieyrn-create.github.io/#work-hinata-seitai-hp">制作サイト一覧へ戻る</a>
+</footer>
+<nav class="mbar" aria-label="ご予約"><a href="#" data-link="line">LINEで初回予約</a><a href="tel:0980000000">電話する</a></nav>
 <script src="links.js" defer></script>
-<script src="motion.js" defer></script>
-<script src="extra.js" defer></script>
+<script>
+(function () {
+  var els = [].slice.call(document.querySelectorAll('.rv'));
+  if (/noanim/.test(location.search) || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
+</script>
 </body>
 </html>
