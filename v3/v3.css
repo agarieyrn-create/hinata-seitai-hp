@@ -96,7 +96,7 @@ main,.foot{margin-left:var(--rail)}
 .ruler .bar .k{background:var(--wall);color:#fff}
 .ruler .ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:6px;font-variant-numeric:lining-nums tabular-nums}
 .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
-.steps3 img{aspect-ratio:3/2;object-fit:cover}
+.steps3 img{width:100%;height:auto;aspect-ratio:3/2!important;object-fit:cover}
 .steps3 h3{font-size:18px;margin-top:16px;letter-spacing:.05em}
 .steps3 h3 small{font-size:13px;color:var(--wood);margin-left:8px;font-weight:700}
 .steps3 p{font-size:15px;color:var(--mute);margin-top:6px;line-height:1.8}
@@ -241,8 +241,7 @@ main,.foot{margin-left:var(--rail)}
   .facts{margin:28px 20px 0;grid-template-columns:1fr}
   .facts div{border-right:0;border-bottom:1px solid var(--line);padding:14px 4px;display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:baseline}
   .facts dd{margin-top:0;font-size:16px}
-  .facts .go{display:block;padding:16px 0 0;border-bottom:0}
-  .facts .go .btn{width:100%}
+  .facts .go{display:none}
   .sec{padding:84px 20px 0}
   .sec.tint{margin-top:84px;padding-bottom:80px}
   .sec.tint + .sec{padding-top:84px}
